@@ -1,122 +1,121 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Aloy Banerjee, Senior Solution Architect, AI, at Cognizant" width="100%">
+  <img src="assets/hero.svg" alt="Aloy Banerjee, Sr Solutions Architect, AI, at Cognizant" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aloy-banerjee-33505883/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn"></a>
-  <a href="https://github.com/AloyBanerjee?tab=repositories&type=source"><img src="https://img.shields.io/badge/Code-Browse%20my%20repos-6D28D9?style=for-the-badge&logo=github" alt="Browse my repositories"></a>
-  <img src="https://img.shields.io/badge/Experience-15%2B%20years-0F766E?style=for-the-badge" alt="15+ years of experience">
+  <a href="#about"><img src="https://img.shields.io/badge/About-15204A?style=for-the-badge" alt="Go to About"></a>
+  <a href="#skills"><img src="https://img.shields.io/badge/Skills-15204A?style=for-the-badge" alt="Go to Skills"></a>
+  <a href="#experience"><img src="https://img.shields.io/badge/Experience-15204A?style=for-the-badge" alt="Go to Experience"></a>
+  <a href="#education"><img src="https://img.shields.io/badge/Education-15204A?style=for-the-badge" alt="Go to Education"></a>
+  <a href="https://www.linkedin.com/in/aloy-banerjee-33505883/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn"></a>
+  <a href="https://github.com/AloyBanerjee?tab=repositories&type=source"><img src="https://img.shields.io/badge/Repositories-6D28D9?style=for-the-badge&logo=github" alt="Browse my repositories"></a>
 </p>
 
-<p align="center">
-  <b>I turn Gen AI and machine learning into working systems for Smart Manufacturing and MedTech.</b><br>
-  Senior Solution Architect, AI at Cognizant · M.Tech (Industrial AI), IIT Madras · Kolkata, India
-</p>
+## About
 
-<p align="center">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Cognizant.png?width=250" alt="Currently at Cognizant Technology Solutions" width="140">
-</p>
-
-## 🧰 Toolbox
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-0F766E?style=flat-square&logo=fastapi&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-6D28D9?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG%20and%20Agents-BE185D?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-9D174D?style=flat-square)
-![NLP](https://img.shields.io/badge/NLP-155E75?style=flat-square)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-92400E?style=flat-square)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Vertex AI](https://img.shields.io/badge/Vertex%20AI-1D4ED8?style=flat-square&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-B91C1C?style=flat-square)
-
-## 💼 Experience
-
-<table>
-<tr>
-<td width="72" valign="top"><img src="assets/logos/cognizant.png" alt="Cognizant logo" width="48"></td>
-<td>
-<b>Sr Solutions Architect</b><br>
-Cognizant · Full-time<br>
-<sub>Apr 2026 – Present<br>Kolkata, West Bengal, India · Hybrid</sub>
-</td>
-</tr>
-<tr>
-<td valign="top"><img src="assets/logos/tcs.png" alt="Tata Consultancy Services logo" width="48"></td>
-<td>
-<b>Tata Consultancy Services</b><br>
-Full-time · 7 yrs 2 mos
-<ul>
-<li><b>Industrial AI - Solution Architect</b><br><sub>Jul 2024 – Mar 2026 · 1 yr 9 mos<br>Kolkata, West Bengal, India · On-site</sub><br><sub>Generative AI, LangChain and Industrial IoT for industrial operations</sub></li>
-<li><b>Associate Consultant</b><br><sub>Jan 2022 – Sep 2024 · 2 yrs 9 mos</sub></li>
-<li><b>Assistant Consultant</b><br><sub>Feb 2019 – Dec 2021 · 2 yrs 11 mos<br>Kolkata, West Bengal, India</sub></li>
-</ul>
-</td>
-</tr>
-<tr>
-<td valign="top"><img src="assets/logos/cognizant.png" alt="Cognizant logo" width="48"></td>
-<td>
-<b>Associate</b><br>
-Cognizant Technology Solutions<br>
-<sub>Sep 2014 – Feb 2019 · 4 yrs 6 mos<br>Kolkata, West Bengal, India</sub>
-</td>
-</tr>
-<tr>
-<td valign="top"><img src="assets/logos/lti.png" alt="L&amp;T Infotech logo" width="48"></td>
-<td>
-<b>Software Developer</b><br>
-L&amp;T Infotech<br>
-<sub>Jun 2011 – Sep 2014 · 3 yrs 4 mos<br>Tamil Nadu, India</sub><br>
-<sub>Web applications on .NET Framework 4.0 and SQL Server</sub>
-</td>
-</tr>
-</table>
+I turn **Generative AI and machine learning into working systems** for **Smart Manufacturing** and **MedTech**. My path runs from .NET developer to delivery manager, architect, and now Sr Solutions Architect in AI.
 
 <details>
-<summary><b>What I delivered along the way</b></summary>
+<summary><b>Generative AI</b> · from idea to production</summary>
+<br>
 
-- **Life Science Gen AI CoE:** diagnostic image segmentation and anomaly detection, complaint management automation and Design History File (DHF) verification
-- **Industrial and healthcare:** predictive maintenance, forecasting and large-scale AI, .NET and Azure solutions
-- **Leadership:** managed a cross-functional offshore team across AI/ML, cloud and .NET
+AI-driven applications for R&D and regulated product development, including Design History File (DHF) verification and complaint management automation.
+
+</details>
+
+<details>
+<summary><b>Industrial AI</b> · keeping equipment running</summary>
+<br>
+
+Predictive maintenance, anomaly detection, forecasting and digital twins that join IoT with machine learning models.
+
+</details>
+
+<details>
+<summary><b>Computer vision</b> · seeing what matters</summary>
+<br>
+
+Image segmentation and anomaly detection for diagnostics.
+
+</details>
+
+<details>
+<summary><b>Leadership</b> · from design to delivery</summary>
+<br>
+
+Cross-functional and offshore teams across AI/ML, cloud and .NET.
+
+</details>
+
+## Skills
+
+<p align="center">
+  <img src="assets/skills.svg" alt="Skills card; the full list is in the text version below" width="100%">
+</p>
+
+<details>
+<summary><b>Read skills as text</b></summary>
+
+- **Generative AI:** Generative AI, Agentic Frameworks, LangChain, RAG and Agents, Conversational AI, Prompt Engineering, Azure OpenAI, Amazon Bedrock, Vertex AI, ChatGPT, ChatGPT API, GitHub Copilot
+- **AI and ML:** Artificial Intelligence, Industrial AI, Intelligent Systems, Machine Learning, Deep Learning, NLP, Computer Vision, Predictive Analytics, Time Series Analysis, Linear Algebra, Industrial IoT
+- **Cloud and DevOps:** Microsoft Azure, AWS, Docker, DevOps, Azure DevOps Server, Git
+- **Backend and Data:** Python, FastAPI, C#, .NET, ASP.NET Core, ASP.NET MVC, .NET Compact Framework, WCF Services, REST APIs, ORM, SQL, Microsoft SQL Server, Databases, Graph Databases
+- **Web and CMS:** HTML, jQuery, JSON, Sitefinity, SDL Tridion, Visual Studio
+- **Ways of working:** Agile Methodologies, Agile Application Development, Agile Web Development, JIRA
+
+</details>
+
+## Experience
+
+<p align="center">
+  <img src="assets/experience.svg" alt="Career timeline from 2011 to now; the same details are in the text version below" width="100%">
+</p>
+
+<details>
+<summary><b>Read as text, with what I delivered</b></summary>
+
+### Cognizant
+**Sr Solutions Architect** · Apr 2026 – Present · Kolkata, India · Hybrid
+
+### Tata Consultancy Services · 7 yrs 2 mos
+- **Industrial AI - Solution Architect** · Jul 2024 – Mar 2026 · Generative AI, LangChain and Industrial IoT
+- **Associate Consultant** · Jan 2022 – Sep 2024
+- **Assistant Consultant** · Feb 2019 – Dec 2021
+
+### Cognizant Technology Solutions
+**Associate** · Sep 2014 – Feb 2019 · Kolkata, India
+
+### L&T Infotech
+**Software Developer** · Jun 2011 – Sep 2014 · Tamil Nadu, India · .NET Framework 4.0 and SQL Server
+
+### Delivered along the way
+- **Life Science Gen AI CoE:** diagnostic image segmentation, complaint management automation and DHF verification
+- **Industrial and healthcare:** predictive maintenance and large-scale AI, .NET and Azure solutions
 - **Web platforms:** led five education and assessment websites, and consumer brand site rebuilds
 - **Enterprise automation:** increment, incentive and international payroll systems
 
 </details>
 
-## 🎓 Education
+## Education
 
-<table>
-<tr>
-<td width="72" valign="top"><img src="assets/logos/iitm.png" alt="IIT Madras logo" width="48"></td>
-<td>
-<b>Indian Institute of Technology, Madras</b><br>
-Master of Technology (M.Tech), Industrial Artificial Intelligence<br>
-<sub>Sep 2022 – Sep 2024</sub>
-</td>
-</tr>
-<tr>
-<td valign="top"><img src="assets/logos/wbut.png" alt="West Bengal University of Technology logo" width="48"></td>
-<td>
-<b>West Bengal University of Technology, Kolkata</b><br>
-B.Tech, Electronics and Communication<br>
-<sub>2007 – 2011 · First Class</sub>
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="assets/education.svg" alt="M.Tech, Industrial Artificial Intelligence, IIT Madras, Sep 2022 to Sep 2024. B.Tech, Electronics and Communication, West Bengal University of Technology, 2007 to 2011, First Class" width="100%">
+</p>
 
-## 🏆 Certifications and awards
+## Certifications and awards
 
-- 🏅 **Microsoft Certified: Azure AI Engineer Associate** (2024)
-- 🐍 **PCAP: Certified Associate in Python Programming** (2022)
-- ⭐ **Star of the Month**, TCS (October 2024) · **Star of the Quarter**, Cognizant (Q3 2013)
+| Certification or award | From | When |
+|---|---|:---:|
+| **Azure AI Engineer Associate** | Microsoft | 2024 |
+| **PCAP: Certified Associate in Python Programming** | Python Institute | 2022 |
+| **Star of the Month** | Tata Consultancy Services | Oct 2024 |
+| **Star of the Quarter** | Cognizant | Q3 2013 |
 
 ---
 
 <p align="center">
-  🗣️ English, Bengali, Hindi · 🌱 Sustainability · 🎬 Movies · 🎵 Music<br><br>
+  English · Bengali · Hindi<br>
+  Sustainability · Movies · Music<br><br>
   <b>Building something in Industrial AI or Gen AI? Say hello on <a href="https://www.linkedin.com/in/aloy-banerjee-33505883/">LinkedIn</a>.</b><br>
-  <sub>Licensed under the <a href="LICENSE">MIT License</a>.</sub>
+  <sub><a href="#about">Back to top</a> · <a href="LICENSE">MIT License</a></sub>
 </p>
