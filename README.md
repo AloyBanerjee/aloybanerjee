@@ -33,16 +33,47 @@
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-B91C1C?style=flat-square)
 
-## 💼 Career
+## 💼 Experience
 
-| | When | Role | Where |
-|:---:|---|---|---|
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Cognizant.png?width=250" alt="Cognizant logo" width="90"> | Now | **Senior Solution Architect, AI** | Cognizant Technology Solutions |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TATA%20Consultancy%20Services%20Logo%20blue.svg?width=250" alt="TCS logo" width="90"> | From 2024 | Industrial AI Solution Architect | Tata Consultancy Services |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TATA%20Consultancy%20Services%20Logo%20blue.svg?width=250" alt="TCS logo" width="90"> | 2022 – 2024 | Associate Consultant, Technical Architect | Tata Consultancy Services |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TATA%20Consultancy%20Services%20Logo%20blue.svg?width=250" alt="TCS logo" width="90"> | 2019 – 2021 | Assistant Consultant, Technical Delivery Manager | Tata Consultancy Services |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Cognizant.png?width=250" alt="Cognizant logo" width="90"> | 2014 – 2019 | Associate, Projects | Cognizant Technology Solutions |
-| | 2011 – 2014 | Software Developer | L&T Infotech |
+<table>
+<tr>
+<td width="72" valign="top"><img src="assets/logos/cognizant.png" alt="Cognizant logo" width="48"></td>
+<td>
+<b>Sr Solutions Architect</b><br>
+Cognizant · Full-time<br>
+<sub>Apr 2026 – Present<br>Kolkata, West Bengal, India · Hybrid</sub>
+</td>
+</tr>
+<tr>
+<td valign="top"><img src="assets/logos/tcs.png" alt="Tata Consultancy Services logo" width="48"></td>
+<td>
+<b>Tata Consultancy Services</b><br>
+Full-time · 7 yrs 2 mos
+<ul>
+<li><b>Industrial AI - Solution Architect</b><br><sub>Jul 2024 – Mar 2026 · 1 yr 9 mos<br>Kolkata, West Bengal, India · On-site</sub><br><sub>Generative AI, LangChain and Industrial IoT for industrial operations</sub></li>
+<li><b>Associate Consultant</b><br><sub>Jan 2022 – Sep 2024 · 2 yrs 9 mos</sub></li>
+<li><b>Assistant Consultant</b><br><sub>Feb 2019 – Dec 2021 · 2 yrs 11 mos<br>Kolkata, West Bengal, India</sub></li>
+</ul>
+</td>
+</tr>
+<tr>
+<td valign="top"><img src="assets/logos/cognizant.png" alt="Cognizant logo" width="48"></td>
+<td>
+<b>Associate</b><br>
+Cognizant Technology Solutions<br>
+<sub>Sep 2014 – Feb 2019 · 4 yrs 6 mos<br>Kolkata, West Bengal, India</sub>
+</td>
+</tr>
+<tr>
+<td valign="top"><img src="assets/logos/lti.png" alt="L&amp;T Infotech logo" width="48"></td>
+<td>
+<b>Software Developer</b><br>
+L&amp;T Infotech<br>
+<sub>Jun 2011 – Sep 2014 · 3 yrs 4 mos<br>Tamil Nadu, India</sub><br>
+<sub>Web applications on .NET Framework 4.0 and SQL Server</sub>
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>What I delivered along the way</b></summary>
@@ -55,9 +86,29 @@
 
 </details>
 
-## 🏆 Credentials
+## 🎓 Education
 
-- 🎓 **M.Tech, Industrial Artificial Intelligence**, IIT Madras (2022 – 2025)
+<table>
+<tr>
+<td width="72" valign="top"><img src="assets/logos/iitm.png" alt="IIT Madras logo" width="48"></td>
+<td>
+<b>Indian Institute of Technology, Madras</b><br>
+Master of Technology (M.Tech), Industrial Artificial Intelligence<br>
+<sub>Sep 2022 – Sep 2024</sub>
+</td>
+</tr>
+<tr>
+<td valign="top"><img src="assets/logos/wbut.png" alt="West Bengal University of Technology logo" width="48"></td>
+<td>
+<b>West Bengal University of Technology, Kolkata</b><br>
+B.Tech, Electronics and Communication<br>
+<sub>2007 – 2011 · First Class</sub>
+</td>
+</tr>
+</table>
+
+## 🏆 Certifications and awards
+
 - 🏅 **Microsoft Certified: Azure AI Engineer Associate** (2024)
 - 🐍 **PCAP: Certified Associate in Python Programming** (2022)
 - ⭐ **Star of the Month**, TCS (October 2024) · **Star of the Quarter**, Cognizant (Q3 2013)
