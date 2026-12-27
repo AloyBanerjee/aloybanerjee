@@ -13,6 +13,14 @@
 
 ## About
 
+<p align="center">
+  <img src="assets/intro.svg" alt="I turn Generative AI and machine learning into working systems that move business forward. The full introduction is in the text version below." width="100%">
+</p>
+
+<details>
+<summary><b>Read the introduction as text</b></summary>
+<br>
+
 > **I turn Generative AI and machine learning into working systems that move business forward.**
 
 For more than 15 years I have built on **Microsoft technologies**, growing from software developer to **.NET application architect**, and into AI. Today I am a **Sr Solutions Architect in AI at Cognizant**, with a B.Tech in Electronics and Communication Engineering from West Bengal University of Technology and an M.Tech in Industrial AI from IIT Madras.
@@ -23,39 +31,26 @@ For more than 15 years I have built on **Microsoft technologies**, growing from 
 
 **Cloud architecture ties it together.** As a .NET architect on Azure and AWS, I design scalable, high-performing systems that fit modern infrastructure. My experience also covers business analysis, DevOps, Sitefinity and SDL Tridion.
 
-This journey is better shared. **[Let's connect](https://www.linkedin.com/in/aloy-banerjee-33505883/)** and build what comes next.
-
-### Explore my focus areas
-
-<details>
-<summary><b>Generative AI</b> · from idea to production</summary>
-<br>
-
-AI-driven applications for R&D and regulated product development, including Design History File (DHF) verification and complaint management automation.
-
 </details>
 
-<details>
-<summary><b>Industrial AI</b> · keeping equipment running</summary>
-<br>
+<p align="center">
+  <a href="https://www.linkedin.com/in/aloy-banerjee-33505883/"><img src="https://img.shields.io/badge/This_journey_is_better_shared-Let's_connect-DB2777?style=for-the-badge&labelColor=6D28D9" alt="This journey is better shared. Let's connect on LinkedIn"></a>
+</p>
 
-Predictive maintenance, anomaly detection, forecasting and digital twins that join IoT with machine learning models.
+### My focus areas
 
-</details>
-
-<details>
-<summary><b>Computer vision</b> · seeing what matters</summary>
-<br>
-
-Image segmentation and anomaly detection for diagnostics.
-
-</details>
+<p align="center">
+  <img src="assets/focus.svg" alt="Focus areas: Generative AI, Industrial AI, computer vision and leadership. Details are in the text version below." width="100%">
+</p>
 
 <details>
-<summary><b>Leadership</b> · from design to delivery</summary>
+<summary><b>Read focus areas as text</b></summary>
 <br>
 
-Cross-functional and offshore teams across AI/ML, cloud and .NET.
+- **Generative AI** (from idea to production): AI-driven applications for R&D and regulated product development, including Design History File (DHF) verification and complaint management automation.
+- **Industrial AI** (keeping equipment running): Predictive maintenance, anomaly detection, forecasting and digital twins that join IoT with machine learning models.
+- **Computer vision** (seeing what matters): Image segmentation and anomaly detection for diagnostics.
+- **Leadership** (from design to delivery): Cross-functional and offshore teams across AI/ML, cloud and .NET.
 
 </details>
 

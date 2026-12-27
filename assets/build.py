@@ -1,5 +1,6 @@
 """Builds the animated SVG cards used by README.md. Run: python assets/build.py"""
 import base64
+import textwrap
 import xml.dom.minidom
 from html import escape
 from pathlib import Path
@@ -68,6 +69,62 @@ def hero():
         body += text(46, 164, role, 23, CYAN, 600, f'class="role{first}" style="animation-delay:{i * 4}s"')
     body += delayed(.5, text(46, 208, "M.Tech, IIT Madras · Kolkata, India · 15+ years in software", 16, SOFT))
     save("hero", 280, "Aloy Banerjee, Sr Solutions Architect, AI, at Cognizant", body)
+
+
+PINK, AMBER, GREEN = "#F9A8D4", "#FCD34D", "#6EE7B7"
+
+
+def lines(x, y, value, width, size=15, fill=SOFT, step=22):
+    return "".join(text(x, y + i * step, line, size, fill) for i, line in enumerate(textwrap.wrap(value, width)))
+
+
+def tinted(x, y, w, h, colour):
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="{colour}" fill-opacity=".09" stroke="{colour}" stroke-opacity=".45"/>'
+            f'<rect x="{x}" y="{y + 16}" width="5" height="{h - 32}" rx="2.5" fill="{colour}"/>')
+
+
+def intro():
+    body = delayed(.1, text(W / 2, 56, "I turn Generative AI and machine learning", 27, WHITE, 700, 'text-anchor="middle"'))
+    body += delayed(.3, text(W / 2, 94, "into working systems that move business forward.", 27, "url(#words)", 700, 'text-anchor="middle"'))
+    body = f'<defs><linearGradient id="words" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="700" y2="0"><stop offset="0" stop-color="{CYAN}"/><stop offset=".5" stop-color="{VIOLET}"/><stop offset="1" stop-color="{PINK}"/></linearGradient></defs>' + body
+    for i, (big, small, colour) in enumerate([("15+ years", "building software", CYAN), ("IIT Madras", "M.Tech, Industrial AI", AMBER), ("Azure certified", "AI Engineer Associate", GREEN)]):
+        x = 24 + i * 240
+        body += delayed(.5 + i * .15, f'<rect x="{x}" y="120" width="232" height="76" rx="14" fill="{colour}" fill-opacity=".10" stroke="{colour}" stroke-opacity=".5"/>'
+                        + text(x + 116, 153, big, 24, colour, 700, 'text-anchor="middle"') + text(x + 116, 178, small, 14, SOFT, 400, 'text-anchor="middle"'))
+    stories = [
+        (CYAN, "Microsoft roots, AI future", "From software developer to .NET application architect, and into AI. Today I am a Sr Solutions Architect in AI at Cognizant."),
+        (VIOLET, "Where my passions meet", "Machine learning and deep learning with Python at the centre. I turn raw data into insight, then build solutions that automate work and support decisions."),
+        (AMBER, "Predicting failure before it happens", "Predictive models and advanced analytics help organisations anticipate equipment failures, prevent downtime and use resources better."),
+        (PINK, "Cloud that ties it together", "Scalable, high-performing systems on Azure and AWS, backed by business analysis, DevOps, Sitefinity and SDL Tridion."),
+    ]
+    y = 212
+    for i, (colour, title, story) in enumerate(stories):
+        height = 50 + len(textwrap.wrap(story, 90)) * 22
+        body += delayed(.9 + i * .2, tinted(24, y, W - 48, height, colour) + text(48, y + 31, title, 18, colour, 700) + lines(48, y + 57, story, 90))
+        y += height + 12
+    save("intro", y + 12, "I turn Generative AI and machine learning into working systems that move business forward.", body)
+
+
+def focus():
+    areas = [  # colour, icon path (24x24), title, tagline, detail
+        (CYAN, "M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z", "Generative AI", "From idea to production",
+         "AI-driven applications for R&D and regulated product development, including DHF verification and complaint management automation."),
+        (AMBER, "M3 12h4l3-8 4 16 3-8h4", "Industrial AI", "Keeping equipment running",
+         "Predictive maintenance, anomaly detection, forecasting and digital twins that join IoT with machine learning models."),
+        (PINK, "M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 9a3 3 0 100 6 3 3 0 000-6z", "Computer vision", "Seeing what matters",
+         "Image segmentation and anomaly detection for diagnostics."),
+        (GREEN, "M9 11a4 4 0 100-8 4 4 0 000 8zM2 21c0-4 3-6 7-6s7 2 7 6M16 4a4 4 0 010 7M18 15c3 1 4 3 4 6", "Leadership", "From design to delivery",
+         "Cross-functional and offshore teams across AI/ML, cloud and .NET."),
+    ]
+    body = ""
+    for i, (colour, icon, title, tagline, detail) in enumerate(areas):
+        x, y = 24 + (i % 2) * 362, 24 + (i // 2) * 210
+        body += delayed(.2 + i * .2, tinted(x, y, 350, 196, colour)
+                        + f'<circle class="pulse" style="animation-delay:{i * .5}s" cx="{x + 46}" cy="{y + 44}" r="25" fill="{colour}" fill-opacity=".22"/>'
+                        + f'<path d="{icon}" transform="translate({x + 34} {y + 32})" fill="none" stroke="{colour}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
+                        + text(x + 84, y + 40, title, 20, WHITE, 700) + text(x + 84, y + 62, tagline, 14, colour, 600)
+                        + lines(x + 24, y + 104, detail, 42))
+    save("focus", 444, "Focus areas: Generative AI, Industrial AI, computer vision and leadership", body)
 
 
 def experience():
@@ -141,7 +198,9 @@ def skills():
 
 if __name__ == "__main__":
     hero()
+    intro()
+    focus()
     experience()
     education()
     skills()
-    print("built hero, experience, education, skills")
+    print("built hero, intro, focus, experience, education, skills")
