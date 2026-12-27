@@ -38,9 +38,9 @@
 | | When | Role | Where |
 |:---:|---|---|---|
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Cognizant.png?width=250" alt="Cognizant logo" width="90"> | Now | **Senior Solution Architect, AI** | Cognizant Technology Solutions |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TATA%20Consultancy%20Services%20Logo%20blue.svg" alt="TCS logo" width="90"> | From 2024 | Industrial AI Solution Architect | Tata Consultancy Services |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TATA%20Consultancy%20Services%20Logo%20blue.svg" alt="TCS logo" width="90"> | 2022 – 2024 | Associate Consultant, Technical Architect | Tata Consultancy Services |
-| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TATA%20Consultancy%20Services%20Logo%20blue.svg" alt="TCS logo" width="90"> | 2019 – 2021 | Assistant Consultant, Technical Delivery Manager | Tata Consultancy Services |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TATA%20Consultancy%20Services%20Logo%20blue.svg?width=250" alt="TCS logo" width="90"> | From 2024 | Industrial AI Solution Architect | Tata Consultancy Services |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TATA%20Consultancy%20Services%20Logo%20blue.svg?width=250" alt="TCS logo" width="90"> | 2022 – 2024 | Associate Consultant, Technical Architect | Tata Consultancy Services |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TATA%20Consultancy%20Services%20Logo%20blue.svg?width=250" alt="TCS logo" width="90"> | 2019 – 2021 | Assistant Consultant, Technical Delivery Manager | Tata Consultancy Services |
 | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Cognizant.png?width=250" alt="Cognizant logo" width="90"> | 2014 – 2019 | Associate, Projects | Cognizant Technology Solutions |
 | | 2011 – 2014 | Software Developer | L&T Infotech |
 
