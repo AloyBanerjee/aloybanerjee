@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Aloy Banerjee, AI and Gen AI Engineer, Industrial AI Solution Architect">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1026"/>
+      <stop offset="0.55" stop-color="#172554"/>
+      <stop offset="1" stop-color="#3B1D6E"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .node { fill: #67E8F9; animation: pulse 3s ease-in-out infinite; }
+    .d1 { animation-delay: 1s; }
+    .d2 { animation-delay: 2s; }
+    @keyframes pulse { 50% { opacity: .3; } }
+    @media (prefers-reduced-motion: reduce) { .node { animation: none; } }
+  </style>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <g stroke="#67E8F9" stroke-opacity=".35" stroke-width="2" fill="none">
+    <path d="M880 80 L980 150 L880 230 M880 80 L980 70 L1090 120 L980 150 L1090 220 L980 250 L880 230 M980 70 L980 150 L980 250 M1090 120 L1090 220"/>
+  </g>
+  <circle class="node" cx="880" cy="80" r="9"/>
+  <circle class="node d1" cx="880" cy="230" r="9"/>
+  <circle class="node d2" cx="980" cy="70" r="9"/>
+  <circle class="node" cx="980" cy="150" r="13"/>
+  <circle class="node d1" cx="980" cy="250" r="9"/>
+  <circle class="node d2" cx="1090" cy="120" r="9"/>
+  <circle class="node d1" cx="1090" cy="220" r="9"/>
+  <text x="70" y="135" font-size="68" font-weight="700" fill="#FFFFFF">Aloy Banerjee</text>
+  <text x="72" y="190" font-size="30" font-weight="600" fill="#67E8F9">AI / Gen AI Engineer · Industrial AI Solution Architect</text>
+  <text x="72" y="238" font-size="23" fill="#CBD5E1">Smart Manufacturing · MedTech · IIT Madras Alumnus</text>
+</svg>
