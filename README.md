@@ -13,7 +13,19 @@
 
 ## About
 
-I turn **Generative AI and machine learning into working systems** for **Smart Manufacturing** and **MedTech**. My path runs from .NET developer to delivery manager, architect, and now Sr Solutions Architect in AI.
+> **I turn Generative AI and machine learning into working systems that move business forward.**
+
+For more than 15 years I have built on **Microsoft technologies**, growing from software developer to **.NET application architect**, and into AI. Today I am a **Sr Solutions Architect in AI at Cognizant**, with a B.Tech in Electronics and Communication Engineering from West Bengal University of Technology and an M.Tech in Industrial AI from IIT Madras.
+
+**AI is where my passions meet.** I work across machine learning and deep learning, with Python at the centre. I start with exploratory data analysis, turning raw data into insight, then build solutions that automate processes and support data-driven decisions.
+
+**Predictive maintenance is a core strength.** Predictive models and advanced analytics help organisations anticipate equipment failures, prevent downtime and use resources better.
+
+**Cloud architecture ties it together.** As a .NET architect on Azure and AWS, I design scalable, high-performing systems that fit modern infrastructure. My experience also covers business analysis, DevOps, Sitefinity and SDL Tridion.
+
+This journey is better shared. **[Let's connect](https://www.linkedin.com/in/aloy-banerjee-33505883/)** and build what comes next.
+
+### Explore my focus areas
 
 <details>
 <summary><b>Generative AI</b> · from idea to production</summary>
