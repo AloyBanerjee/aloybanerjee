@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Aloy Banerjee, AI and Gen AI Engineer, Industrial AI Solution Architect">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Aloy Banerjee, Senior Solution Architect, AI, at Cognizant">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B1026"/>
@@ -26,6 +26,6 @@
   <circle class="node d2" cx="1090" cy="120" r="9"/>
   <circle class="node d1" cx="1090" cy="220" r="9"/>
   <text x="70" y="135" font-size="68" font-weight="700" fill="#FFFFFF">Aloy Banerjee</text>
-  <text x="72" y="190" font-size="30" font-weight="600" fill="#67E8F9">AI / Gen AI Engineer · Industrial AI Solution Architect</text>
+  <text x="72" y="190" font-size="30" font-weight="600" fill="#67E8F9">Senior Solution Architect, AI · Cognizant</text>
   <text x="72" y="238" font-size="23" fill="#CBD5E1">Smart Manufacturing · MedTech · IIT Madras Alumnus</text>
 </svg>

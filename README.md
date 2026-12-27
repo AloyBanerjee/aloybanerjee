@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Aloy Banerjee, AI / Gen AI Engineer and Industrial AI Solution Architect" width="100%">
+  <img src="assets/banner.svg" alt="Aloy Banerjee, Senior Solution Architect, AI, at Cognizant" width="100%">
 </p>
 
 <p align="center">
@@ -10,65 +10,12 @@
 
 <p align="center">
   <b>I turn Gen AI and machine learning into working systems for Smart Manufacturing and MedTech.</b><br>
-  Industrial AI Solution Architect at TCS · M.Tech (Industrial AI), IIT Madras · Kolkata, India
+  Senior Solution Architect, AI at Cognizant · M.Tech (Industrial AI), IIT Madras · Kolkata, India
 </p>
 
-## 🚀 Flagship build: RAG Arena
-
-**Which RAG setup really works best?** [RAG Arena](https://github.com/AloyBanerjee/ChatComparer) answers that by running them side by side and comparing latency, tokens, cost and retrieval stats.
-
-```mermaid
-flowchart LR
-    A[📄 Your documents] --> B[27 RAG techniques]
-    B --> C[4 agent modes]
-    C --> D[11 LLM providers]
-    D --> E[📊 Side-by-side scorecard]
-```
-
-- **Techniques:** HyDE, fusion retrieval, reranking, GraphRAG, RAPTOR, Self-RAG, CRAG and more
-- **Agent modes:** direct, ReAct, deep agent and self-correcting
-- **Built with:** Python, FastAPI, FAISS and plain JavaScript
-
-## 🧪 More from my lab
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🤖 <a href="https://github.com/AloyBanerjee/GoogleADKRAG">Google ADK RAG agent</a></h3>
-<p>Ask questions of document collections and manage them through an agent on Vertex AI.</p>
-<code>Python</code> <code>Google ADK</code> <code>Vertex AI</code>
-</td>
-<td width="50%" valign="top">
-<h3>☀️ <a href="https://github.com/AloyBanerjee/SolarPowerPrediction">Solar power prediction</a></h3>
-<p>Forecasting solar power output, with feature engineering and model comparison.</p>
-<code>Jupyter</code> <code>PyCaret</code> <code>pmdarima</code>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🔧 <a href="https://github.com/AloyBanerjee/M-Tech-Code">IIT Madras M.Tech work</a></h3>
-<p>AI labs, predictive maintenance with a particle filter mini project, and model predictive control study.</p>
-<code>Python</code> <code>Predictive maintenance</code>
-</td>
-<td width="50%" valign="top">
-<h3>⚡ <a href="https://github.com/AloyBanerjee/deep-RAG">Cached RAG pipeline</a></h3>
-<p>A design sketch of a multi-stage RAG flow: cache check, retrieval, re-ranking and feedback.</p>
-<code>Python</code> <code>Caching</code> <code>Re-ranking</code>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🐳 <a href="https://github.com/AloyBanerjee/DockerAksStudy">Docker and AKS study</a></h3>
-<p>Taking a .NET app to Azure Kubernetes Service through a pipeline.</p>
-<code>C#</code> <code>Docker</code> <code>AKS</code> <code>Azure Pipelines</code>
-</td>
-<td width="50%" valign="top">
-<h3>📚 <a href="https://github.com/AloyBanerjee/AI-Gen-AI-Coding">Gen AI coding notes</a></h3>
-<p>Hands-on Gen AI practice, organised as a learning repository.</p>
-<code>Jupyter</code> <code>Gen AI</code>
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Cognizant.png?width=250" alt="Currently at Cognizant Technology Solutions" width="140">
+</p>
 
 ## 🧰 Toolbox
 
@@ -88,13 +35,14 @@ flowchart LR
 
 ## 💼 Career
 
-| When | Role | Where |
-|---|---|---|
-| 2024 – now | **Industrial AI Solution Architect** | Tata Consultancy Services |
-| 2022 – 2024 | Associate Consultant, Technical Architect | Tata Consultancy Services |
-| 2019 – 2021 | Assistant Consultant, Technical Delivery Manager | Tata Consultancy Services |
-| 2014 – 2019 | Associate, Projects | Cognizant |
-| 2011 – 2014 | Software Developer | L&T Infotech |
+| | When | Role | Where |
+|:---:|---|---|---|
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Cognizant.png?width=250" alt="Cognizant logo" width="90"> | Now | **Senior Solution Architect, AI** | Cognizant Technology Solutions |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TATA%20Consultancy%20Services%20Logo%20blue.svg" alt="TCS logo" width="90"> | From 2024 | Industrial AI Solution Architect | Tata Consultancy Services |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TATA%20Consultancy%20Services%20Logo%20blue.svg" alt="TCS logo" width="90"> | 2022 – 2024 | Associate Consultant, Technical Architect | Tata Consultancy Services |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TATA%20Consultancy%20Services%20Logo%20blue.svg" alt="TCS logo" width="90"> | 2019 – 2021 | Assistant Consultant, Technical Delivery Manager | Tata Consultancy Services |
+| <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Cognizant.png?width=250" alt="Cognizant logo" width="90"> | 2014 – 2019 | Associate, Projects | Cognizant Technology Solutions |
+| | 2011 – 2014 | Software Developer | L&T Infotech |
 
 <details>
 <summary><b>What I delivered along the way</b></summary>
